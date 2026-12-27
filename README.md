@@ -1,0 +1,40 @@
+<h1 align="center">Hi, I’m Joever E. Monceda 👋</h1>
+
+<p align="center"><strong>Team Lead · Senior Software Engineer · Solution Architect</strong><br>Cloud &amp; Platform Engineering · DevOps · AI Automation</p>
+
+<p align="center"><a href="https://www.linkedin.com/in/joever-monceda/"><img src="assets/linkedin-icon.png" alt="LinkedIn" width="114" height="40"></a> <a href="https://www.youtube.com/watch?v=be5JRbIpLIw"><img src="assets/youtube-icon.png" alt="YouTube" width="115" height="40"></a> <a href="https://joever-monceda.medium.com/"><img src="assets/medium-icon.png" alt="Medium" width="114" height="40"></a> <a href="https://github.com/Ethan0007"><img src="assets/github-icon.png" alt="GitHub" width="106" height="40"></a> <a href="https://joevermonceda.netlify.app"><img src="assets/portfolio.png" alt="Portfolio" width="116" height="40"></a></p>
+
+I have 17 years of experience in software engineering. I build .NET applications, design event-driven services, and help teams automate how they test and deploy software on Azure and AWS.
+
+🏆 **Outstanding Alumni of Science and Technology, 2025**
+
+## What I work on
+
+| Focus | Work |
+| --- | --- |
+| Software engineering | Designing APIs, building web and mobile applications, and connecting systems through event-driven architecture. |
+| Enterprise engineering | Turning complex business processes into automated workflows that connect enterprise applications and keep data consistent across systems. |
+| Solution architecture | Designing and setting up cloud environments for development, testing, staging, and production. Defining how services connect and who can access them. |
+| Platform engineering & DevOps | Managing environments with infrastructure as code and automating deployments with CI/CD and GitOps. |
+| AI engineering & automation | Integrating AI coding assistants, autonomous agents, and intelligent workflows into software development, enterprise systems, and DevOps processes. |
+| Quality & security | Automating API and browser tests, monitoring applications, and running performance tests. |
+
+## Tech stack
+
+<p align="center">
+<img src="assets/azure.png" alt="Azure" width="40" height="40" title="Azure"> <img src="assets/amazonwebservices.png" alt="AWS" width="40" height="40" title="AWS"> <img src="assets/terraform.png" alt="Terraform" width="40" height="40" title="Terraform"> <img src="assets/bicep.png" alt="Bicep" width="40" height="40" title="Bicep"> <img src="assets/docker.png" alt="Docker" width="40" height="40" title="Docker"> <img src="assets/kubernetes.png" alt="Kubernetes" width="40" height="40" title="Kubernetes"> <img src="assets/azure-devops.png" alt="Azure DevOps" width="40" height="40" title="Azure DevOps"> <img src="assets/gitlab.png" alt="GitLab CI/CD" width="40" height="40" title="GitLab CI/CD"> <img src="assets/argocd.png" alt="Argo CD" width="40" height="40" title="Argo CD"> <img src="assets/githubactions.png" alt="GitHub Actions" width="40" height="40" title="GitHub Actions"> <img src="assets/jenkins.png" alt="Jenkins" width="40" height="40" title="Jenkins"><br>
+<img src="assets/csharp.png" alt="C#" width="40" height="40" title="C#"> <img src="assets/python.png" alt="Python" width="40" height="40" title="Python"> <img src="assets/javascript.png" alt="JavaScript" width="40" height="40" title="JavaScript"> <img src="assets/java.png" alt="Java" width="40" height="40" title="Java"> <img src="assets/bash.png" alt="Bash" width="40" height="40" title="Bash"> <img src="assets/dotnet.png" alt=".NET" width="40" height="40" title=".NET"> <img src="assets/nodejs-icon.png" alt="Node.js" width="40" height="40" title="Node.js"> <img src="assets/spring.png" alt="Spring" width="40" height="40" title="Spring"> <img src="assets/maven.png" alt="Maven" width="40" height="40" title="Maven"> <img src="assets/n8n.png" alt="n8n" width="40" height="40" title="n8n"> <img src="assets/elsa-workflows.png" alt="Elsa Workflows" width="40" height="40" title="Elsa Workflows"><br>
+<img src="assets/vuejs.png" alt="Vue.js" width="40" height="40" title="Vue.js"> <img src="assets/react.png" alt="React" width="40" height="40" title="React"> <img src="assets/angular.png" alt="Angular" width="40" height="40" title="Angular"> <img src="assets/knockout.png" alt="Knockout.js" width="40" height="40" title="Knockout.js"> <img src="assets/reactnative.png" alt="React Native" width="40" height="40" title="React Native"> <img src="assets/flutter.png" alt="Flutter" width="40" height="40" title="Flutter"> <img src="assets/visualstudio.png" alt="Visual Studio" width="40" height="40" title="Visual Studio"> <img src="assets/vscode.png" alt="VS Code" width="40" height="40" title="VS Code"> <img src="assets/pycharm.png" alt="PyCharm" width="40" height="40" title="PyCharm"> <img src="assets/rider.png" alt="Rider" width="40" height="40" title="Rider"> <img src="assets/github.png" alt="GitHub" width="40" height="40" title="GitHub"><br>
+<img src="assets/service-bus.png" alt="Azure Service Bus" width="40" height="40" title="Azure Service Bus"> <img src="assets/event-hubs.png" alt="Azure Event Hubs" width="40" height="40" title="Azure Event Hubs"> <img src="assets/event-grid.png" alt="Azure Event Grid" width="40" height="40" title="Azure Event Grid"> <img src="assets/apachekafka.png" alt="Apache Kafka" width="40" height="40" title="Apache Kafka"> <img src="assets/api-management.png" alt="Azure API Management" width="40" height="40" title="Azure API Management"> <img src="assets/kong-icon.png" alt="Kong Gateway" width="40" height="40" title="Kong Gateway"> <img src="assets/keycloak.png" alt="Keycloak" width="40" height="40" title="Keycloak"> <img src="assets/azure-key-vault.png" alt="Azure Key Vault" width="40" height="40" title="Azure Key Vault"> <img src="assets/owasp.png" alt="OWASP" width="40" height="40" title="OWASP"> <img src="assets/application-insights.png" alt="Azure Application Insights" width="40" height="40" title="Azure Application Insights"> <img src="assets/grafana.png" alt="Grafana" width="40" height="40" title="Grafana"><br>
+<img src="assets/postman.png" alt="Postman" width="40" height="40" title="Postman"> <img src="assets/selenium.png" alt="Selenium" width="40" height="40" title="Selenium"> <img src="assets/cypressio.png" alt="Cypress" width="40" height="40" title="Cypress"> <img src="assets/playwright.png" alt="Playwright" width="40" height="40" title="Playwright"> <img src="assets/miro-icon.png" alt="Miro" width="40" height="40" title="Miro"> <img src="assets/figma.png" alt="Figma" width="40" height="40" title="Figma"> <img src="assets/pytorch.png" alt="PyTorch" width="40" height="40" title="PyTorch"> <img src="assets/tensorflow.png" alt="TensorFlow" width="40" height="40" title="TensorFlow"> <img src="assets/raspberrypi.png" alt="Raspberry Pi" width="40" height="40" title="Raspberry Pi"> <img src="assets/windows11.png" alt="Windows" width="40" height="40" title="Windows"> <img src="assets/linux.png" alt="Linux" width="40" height="40" title="Linux"><br>
+<img src="assets/codex.png" alt="OpenAI Codex" width="40" height="40" title="OpenAI Codex"> <img src="assets/claude-code.png" alt="Claude Code" width="40" height="40" title="Claude Code"> <img src="assets/openclaw-icon.png" alt="OpenClaw" width="40" height="40" title="OpenClaw">
+</p>
+
+## Featured projects
+
+- **[XGit.IO](https://github.com/Ethan0007/XGit.IO)** — A desktop Git collaboration tool for teams that host their own repositories.
+- **[Skquad](https://github.com/skquad-ai/skquad)** — A Kubernetes-native platform for coordinating AI agents, managing their permissions, and auditing their activity.
+- **[JSanitizer](https://github.com/Ethan0007/JSanitizer)** — Configurable C# extensions for sanitising string values in XML and JSON.
+- **[AdaptiveRateLimit](https://github.com/Ethan0007/AdaptiveRateLimit)** — Adaptive rate limiting for ASP.NET Core applications.
+- **[KriPoint](https://github.com/Ethan0007/KriPoint)** — HTTP payload encryption for Axios and ASP.NET Core.
+- **[PointId](https://github.com/Ethan0007/PointId)** — An alternative to GUIDs for generating unique identifiers.
