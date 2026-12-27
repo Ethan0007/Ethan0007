@@ -12,12 +12,12 @@ I have 17 years of experience in software engineering. I build .NET applications
 
 | Focus | Work |
 | --- | --- |
-| Software engineering | Designing APIs, building web and mobile applications, and connecting systems through event-driven architecture. |
-| Enterprise engineering | Turning complex business processes into automated workflows that connect enterprise applications and keep data consistent across systems. |
-| Solution architecture | Designing and setting up cloud environments for development, testing, staging, and production. Defining how services connect and who can access them. |
-| Platform engineering & DevOps | Managing environments with infrastructure as code and automating deployments with CI/CD and GitOps. |
-| AI engineering & automation | Integrating AI coding assistants, autonomous agents, and intelligent workflows into software development, enterprise systems, and DevOps processes. |
-| Quality & security | Automating API and browser tests, monitoring applications, and running performance tests. |
+| 💻 Software engineering | Designing APIs, building web and mobile applications, and connecting systems through event-driven architecture. |
+| 🏢 Enterprise engineering | Turning complex business processes into automated workflows that connect enterprise applications and keep data consistent across systems. |
+| 📐 Solution architecture | Designing and setting up cloud environments for development, testing, staging, and production. Defining how services connect and who can access them. |
+| 🚀 Platform engineering & DevOps | Managing environments with infrastructure as code and automating deployments with CI/CD and GitOps. |
+| 🤖 AI engineering & automation | Integrating AI coding assistants, autonomous agents, and intelligent workflows into software development, enterprise systems, and DevOps processes. |
+| 🛡️ Quality & security | Automating API and browser tests, monitoring applications, and running performance tests. |
 
 ## Tech stack
 
