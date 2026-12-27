@@ -12,6 +12,7 @@ I have 17 years of experience in software engineering. I build .NET applications
 
 | Focus | Work |
 | --- | --- |
+| 💡 Startup & Product Engineering | Turn ideas into viable products, from concept validation and MVP development to production deployment, scaling, monetization, and sustainable revenue streams. |
 | 💻 Software engineering | Designing APIs, building web and mobile applications, and connecting systems through event-driven architecture. |
 | 🏢 Enterprise engineering | Turning complex business processes into automated workflows that connect enterprise applications and keep data consistent across systems. |
 | 📐 Solution architecture | Designing and setting up cloud environments for development, testing, staging, and production. Defining how services connect and who can access them. |
